@@ -1,0 +1,13 @@
+# secrets
+.env
+.env.*
+
+# deps (directories AND symlinks named node_modules)
+node_modules
+**/node_modules
+
+# os
+.DS_Store
+
+# slidev cache
+**/.slidev/
